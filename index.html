@@ -1,70 +1,138 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
-<meta name="description" content="Saber 的个人主页。喜欢软件开发、系统设计和技术图解。">
-<title>Saber · 个人主页</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#090918"><title>Saber</title>
+<meta name="description" content="一座悬于夜湖之上的星之仪。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='11' fill='%2315102a'/%3E%3Cpath d='m24 5 11 18-11 20-11-20z' fill='%23cdb0ff'/%3E%3Cpath d='M24 5v38l11-20z' fill='%239271cf'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--bg:#100e18;--ink:#f6f2ff;--sub:#beb7d0;--accent:#cdb4ff;--rule:#f0ddff24}
-*{box-sizing:border-box}
-html{min-width:0}
-body{margin:0;background:radial-gradient(ellipse at 78% 31%,#241839 0,transparent 50%),var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.6}
-.shell{width:min(1120px,100% - clamp(36px,10vw,112px));margin:auto;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
-header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px}
-header{padding:25px 0;border-bottom:1px solid var(--rule)}
-.brand{display:inline-flex;align-items:center;gap:12px;font-weight:650}
-.brand svg{width:32px;height:32px;flex:none}
-.small{font-size:.7rem;font-weight:650;letter-spacing:.19em;color:var(--sub)}
-main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.97fr);align-items:center;gap:clamp(26px,5vw,64px);padding:clamp(52px,9vw,120px) 0}
-.kicker{margin:0 0 15px;display:flex;align-items:center;gap:10px;color:var(--accent)}
-.kicker::before{content:"";width:6px;height:6px;border-radius:50%;background:#d0afff;box-shadow:0 0 14px #b887ff}
-h1{margin:0;font-size:clamp(4.15rem,10vw,8.6rem);font-weight:710;letter-spacing:-.085em;line-height:.98}
-h1 span{color:#cba9ff}
-.lead{max-width:28em;margin:27px 0 0;font-size:clamp(1.04rem,1.8vw,1.26rem);line-height:1.85;color:var(--sub)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
-.tags li{color:#e0d5f5;border:1px solid var(--rule);background:#291f3b80;border-radius:999px;padding:5px 13px;font-size:.83rem}
-.art{position:relative;isolation:isolate;min-width:0;aspect-ratio:1.1;display:grid;place-items:center;overflow:hidden;border:1px solid var(--rule);border-radius:24px;background:radial-gradient(ellipse at 50% 43%,#59347d65,transparent 65%),#15111f}
-.art::before{content:"";position:absolute;inset:0;background:radial-gradient(circle,#d9bdff3d 1px,transparent 1.3px) 0 0/19px 19px;opacity:.55;z-index:-1}
-.art svg{width:100%;height:100%;display:block}
-.art-label{position:absolute;right:17px;bottom:13px;margin:0;color:#d6bddf;font-size:.66rem;letter-spacing:.2em}
-footer{padding:19px 0 24px;border-top:1px solid var(--rule);color:var(--sub);font-size:.79rem}
-@media(max-width:700px){header{padding:19px 0}main{grid-template-columns:1fr;gap:33px;padding:44px 0}.art{aspect-ratio:1.35;max-height:390px}h1{font-size:clamp(4rem,18vw,7rem)}.lead{margin-top:19px}}
-</style>
-</head>
-<body>
-<div class="shell">
-<header>
-<div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none"><rect x=".5" y=".5" width="31" height="31" rx="9" fill="#272037" stroke="#e9d3ff45"/><path d="M16 5.5 19 13l7.5 3-7.5 3-3 7.5-3-7.5-7.5-3 7.5-3Z" fill="#d5b8ff"/></svg><span>Saber</span></div>
-<span class="small" lang="en">PERSONAL SITE</span>
-</header>
-<main>
-<section aria-labelledby="hello">
-<p class="kicker small" lang="en">HELLO, I'M</p>
-<h1 id="hello">Saber<span>.</span></h1>
-<p class="lead">喜欢研究软件是怎么工作的，也喜欢把复杂的东西画清楚、做成好用的小工具。</p>
-<ul class="tags" aria-label="兴趣"><li>软件开发</li><li>系统设计</li><li>技术图解</li></ul>
-</section>
-<div class="art" aria-hidden="true">
-<svg viewBox="0 0 480 430" preserveAspectRatio="xMidYMid meet" fill="none">
-<defs>
-<linearGradient id="crystal" x1="120" y1="70" x2="350" y2="330" gradientUnits="userSpaceOnUse"><stop stop-color="#f1d7ff"/><stop offset=".49" stop-color="#bf8aff"/><stop offset="1" stop-color="#8150dd"/></linearGradient>
-<radialGradient id="aura"><stop stop-color="#bd83ff" stop-opacity=".38"/><stop offset="1" stop-color="#bd83ff" stop-opacity="0"/></radialGradient>
-</defs>
-<circle cx="240" cy="211" r="155" fill="url(#aura)"/>
-<g stroke="#caa7ff" stroke-opacity=".23"><circle cx="240" cy="211" r="149" stroke-dasharray="2 6"/><circle cx="240" cy="211" r="112"/><ellipse cx="240" cy="211" rx="190" ry="70" transform="rotate(-24 240 211)"/><ellipse cx="240" cy="211" rx="177" ry="75" transform="rotate(29 240 211)"/><path d="M45 211h390M240 39v344" stroke-dasharray="3 8"/><path d="M73 113h20m-10-10v20m311 172h20m-10-10v20M102 321h12m-6-6v12"/></g>
-<path d="m240 80 76 130-76 130-76-130Z" fill="#261c38" stroke="url(#crystal)" stroke-width="1.5"/>
-<path d="m240 95 64 115-64 115-64-115Z" fill="url(#crystal)" fill-opacity=".25"/>
-<path d="m240 100 0 110 64 0Zm0 110-64 0 64 110Z" fill="url(#crystal)" fill-opacity=".65"/>
-<path d="M240 95v230m-65-115h130" stroke="#eedaff" stroke-opacity=".6"/>
-<path d="m240 184 7 20 20 6-20 7-7 20-7-20-20-7 20-6Z" fill="#f4e4ff"/>
-<g fill="#dabbff"><circle cx="377" cy="135" r="3"/><circle cx="98" cy="290" r="2.5"/><circle cx="325" cy="313" r="2.5"/><circle cx="150" cy="119" r="2"/><circle cx="417" cy="211" r="2"/></g>
-</svg>
-<p class="art-label" lang="en">LILAC / STUDY 01</p>
-</div>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#080817}
+*{box-sizing:border-box}html,body{margin:0;min-width:240px;width:100%;height:100%}body{overflow:hidden}
+main{position:relative;isolation:isolate;width:100%;height:100%;height:100svh;overflow:hidden;background:radial-gradient(ellipse at 51% 43%,#302049 0%,#171932 32%,#0a101f 62%,#080916 100%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.frame{pointer-events:none;position:absolute;inset:max(17px,3vh) max(17px,2.8vw);--c:rgba(225,208,242,.34);--l:24px;background:linear-gradient(var(--c),var(--c)) left top/var(--l) 1px,linear-gradient(var(--c),var(--c)) left top/1px var(--l),linear-gradient(var(--c),var(--c)) right top/var(--l) 1px,linear-gradient(var(--c),var(--c)) right top/1px var(--l),linear-gradient(var(--c),var(--c)) left bottom/var(--l) 1px,linear-gradient(var(--c),var(--c)) left bottom/1px var(--l),linear-gradient(var(--c),var(--c)) right bottom/var(--l) 1px,linear-gradient(var(--c),var(--c)) right bottom/1px var(--l);background-repeat:no-repeat}
+.zenith{position:absolute;top:max(25px,5vh);left:50%;width:116px;transform:translateX(-50%);opacity:.82;color:#dfc8ad;pointer-events:none}
+.signature{position:absolute;left:4%;right:4%;top:83.5%;transform:translateY(-50%);text-align:center;pointer-events:none;color:#f1eaf8}
+h1{margin:0;text-indent:.28em;font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.06;font-size:clamp(43px,min(7vw,9.7vh),95px);letter-spacing:.28em;text-shadow:0 2px 20px #0a061d,0 0 40px #b28bf44d}
+.divider{display:flex;align-items:center;justify-content:center;gap:11px;margin:.6rem auto 0}.divider:before,.divider:after{content:"";height:1px;width:clamp(34px,5vw,67px);background:linear-gradient(90deg,transparent,#b7a3c390)}.divider:after{transform:rotate(180deg)}.divider i{width:4px;height:4px;transform:rotate(45deg);background:#eacbb8;box-shadow:0 0 8px #dcaac688}
+.motion{display:none;position:absolute;right:max(26px,calc(2.8vw + 10px),env(safe-area-inset-right));bottom:max(24px,calc(3vh + 6px),env(safe-area-inset-bottom));width:43px;height:43px;align-items:center;justify-content:center;color:#e6d9f0;border:1px solid #d4c2e044;border-radius:50%;background:#110f22a8;cursor:pointer;touch-action:manipulation}
+.resonate{display:none;position:absolute;left:50%;top:41.4%;width:min(34vw,21vh);height:min(47vw,44vh);padding:0;transform:translate(-50%,-50%);background:transparent;border:0;border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}.loaded .resonate{display:block}.resonate:focus-visible{outline:1px dashed #e9cdf2;outline-offset:12px}.resonate[disabled]{cursor:default}.motion.ready{display:flex}@media(orientation:portrait){.resonate{top:44.1%}}.motion:hover{border-color:#e8d1f1aa}.motion:focus-visible{outline:2px solid #e4c7ff;outline-offset:4px}.motion svg{width:13px;height:13px;fill:currentColor}.motion .play,.motion[aria-pressed=true] .pause{display:none}.motion[aria-pressed=true] .play{display:block}
+.fallback{position:absolute;left:50%;top:42%;width:min(48vw,40vh);height:min(48vw,40vh);transform:translate(-50%,-50%);filter:drop-shadow(0 0 28px #b275dc99)}.loaded .fallback{display:none}
+@media(max-height:390px){.zenith{width:68px;top:12px}.frame{inset:8px 14px}.motion{bottom:12px;right:22px}.divider{margin-top:2px}h1{font-size:32px}}
+@media(max-width:430px){.frame{--l:15px}.zenith{width:84px}.signature{top:81.5%}h1{font-size:clamp(38px,12vw,54px)}}
+</style></head>
+<body><main aria-label="夜湖上的星之仪">
+<canvas id="sky" aria-hidden="true"></canvas><canvas id="stage" aria-hidden="true"></canvas>
+<svg class="fallback" viewBox="0 0 200 200" aria-hidden="true" fill="none"><ellipse cx="100" cy="99" rx="92" ry="26" transform="rotate(-20 100 99)" stroke="#c4a9dc"/><path d="m100 10 41 78-9 27-32 75-37-76-6-27z" fill="#a681cf"/><path d="m100 10-12 85 12 95 32-75 9-27z" fill="#7455a7"/><path d="m100 10 16 81-16 99-12-95z" fill="#dfc8f4"/><path d="m88 95 28-4-16 99z" fill="#a881cc"/></svg>
+<svg class="zenith" viewBox="0 0 124 29" fill="none" aria-hidden="true"><g stroke="currentColor" stroke-width=".8"><path d="M2 14.5h44m32 0h44M51 14.5l11-10 11 10-11 10z"/><circle cx="62" cy="14.5" r="5"/><path d="M62 0v3m0 23v3"/></g><circle cx="62" cy="14.5" r="1.5" fill="currentColor"/></svg>
+<button type="button" class="resonate" aria-label="点亮星环" title="点亮星环"></button>
+<div class="signature"><h1 aria-label="Saber">SABER</h1><div class="divider" aria-hidden="true"><i></i></div></div><div class="frame" aria-hidden="true"></div>
+<button type="button" class="motion" aria-label="暂停动画" title="暂停动画" aria-pressed="false"><svg viewBox="0 0 12 12" aria-hidden="true"><path class="pause" d="M2.5 1h2.4v10H2.5zm4.6 0h2.4v10H7.1z"/><path class="play" d="M3 1l8 5-8 5z"/></svg></button>
 </main>
-<footer><span>© Saber</span><span>Leistia</span></footer>
-</div>
-</body>
-</html>
+<script>
+"use strict";
+(() => {
+  const sky=document.getElementById("sky"), stage=document.getElementById("stage"), root=document.querySelector("main"), control=document.querySelector(".motion");
+  const b=sky.getContext("2d",{alpha:false}), c=stage.getContext("2d"); if(!b||!c) return;
+  const TAU=2*Math.PI, sin=Math.sin, cos=Math.cos, min=Math.min, max=Math.max, clamp=(a,l,h)=>min(h,max(l,a));
+  const jewelButton=document.querySelector(".resonate");const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
+  let W=1,H=1,D=1,S=1,CX=0,CY=0,horizon=0,t=0,prev=0,raf=0,paused=motion.matches,frameAt=0;
+  let dx=0,dy=0,wantX=0,wantY=0, glints=[],pulse=0;
+  function rng(seed){return()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}}
+  function path(g,points,fill,stroke,width=1){g.beginPath();points.forEach((p,i)=>i?g.lineTo(...p):g.moveTo(...p));if(fill){g.closePath();g.fillStyle=fill;g.fill()}if(stroke){g.strokeStyle=stroke;g.lineWidth=width;g.stroke()}}
+  function radial(g,x,y,rx,ry,stops){g.save();g.translate(x,y);g.scale(rx,ry);const q=g.createRadialGradient(0,0,0,0,0,1);stops.forEach(z=>q.addColorStop(z[0],z[1]));g.fillStyle=q;g.fillRect(-1,-1,2,2);g.restore()}
+  function dot(g,x,y,r,col){g.beginPath();g.arc(x,y,r,0,TAU);g.fillStyle=col;g.fill()}
+  function twinkle(g,x,y,r,col){g.fillStyle=col;g.beginPath();g.moveTo(x,y-r);g.quadraticCurveTo(x+r*.13,y-r*.1,x+r*.85,y);g.quadraticCurveTo(x+r*.11,y+r*.09,x,y+r);g.quadraticCurveTo(x-r*.1,y+r*.11,x-r*.85,y);g.quadraticCurveTo(x-r*.12,y-r*.12,x,y-r);g.fill()}
+  function mountainLine(z,r){
+    const n=70, layers=[...Array(5)].map((_,j)=>Array.from({length:5*2**j+2},r));
+    return Array.from({length:n+1},(_,i)=>{const u=i/n, side=Math.pow(Math.abs(u-.52)*1.9,1.35), ridge=layers.reduce((a,l,j)=>{let k=u*(l.length-2),h=Math.floor(k);return a+((1-(k-h))*l[h]+(k-h)*l[h+1])/(2**j)},0);
+      return [u*W,horizon-H*(.012+z*.006+(side*.11+.035)*ridge+sin(u*6.3+z)*.009)];});
+  }
+  function paintSky(){
+    const r=rng(1021), dpr=D;
+    b.setTransform(dpr,0,0,dpr,0,0);const base=b.createLinearGradient(0,0,W*.19,H);[[0,"#07091b"],[.24,"#10132e"],[.5,"#2f254d"],[.66,"#65516b"],[1,"#100f23"]].forEach(v=>base.addColorStop(...v));b.fillStyle=base;b.fillRect(0,0,W,H);
+    radial(b,W*.13,H*.43,W*.58,H*.38,[[0,"#203d6f88"],[1,"#15203e00"]]);
+    radial(b,W*.78,H*.29,W*.56,H*.37,[[0,"#59367586"],[1,"#271b3c00"]]);
+    // Thin, curved bands of stardust: generate the clouds once, not per frame.
+    b.save();b.globalCompositeOperation="screen";
+    for(let i=0;i<170;i++){const u=r(),v=(r()+r()+r()-1.5),x=(u*1.55-.28)*W, y=(.56-.66*u+.10*sin(u*7.7)+v*.13)*H, rw=(.018+r()*.078)*W,rh=(.012+r()*.041)*H;
+      radial(b,x,y,rw,rh,[[0,i%5?"rgba(111,73,148,.048)":"rgba(72,120,161,.052)"],[1,"rgba(40,25,70,0)"]])}
+    b.restore();
+    for(let i=0,n=min(850,Math.round(W*H/1000))+70;i<n;i++){const x=r()*W,y=r()*horizon,size=(.3+Math.pow(r(),4)*1.05),a=(.15+r()*.65)*(1-.57*y/horizon);dot(b,x,y,size,"rgba(228,221,249,"+a+")");if(size>1.24&&r()>.50)twinkle(b,x,y,size*2.6,"rgba(225,204,240,.44)")}
+    // A tiny moon is a second, deliberately quieter source of light.
+    const mx=W*(W<H?.79:.76),my=H*.202,mr=clamp(min(W,H)*.025,6,18);
+    radial(b,mx,my,mr*3.7,mr*3.7,[[0,"#c8c0eb28"],[1,"#b6b4d900"]]);b.save();b.translate(mx,my);b.rotate(-.55);b.beginPath();b.arc(0,0,mr,-Math.PI*.57,Math.PI*.58);b.quadraticCurveTo(mr*.91,0,mr*cos(-Math.PI*.57),mr*sin(-Math.PI*.57));b.closePath();b.fillStyle="#e0d6edbb";b.fill();b.restore();
+    const glow=H*.12;radial(b,CX,horizon,W*.63,glow,[[0,"#e5b5cf50"],[.5,"#ab86be25"],[1,"#a475b400"]]);
+    const ranges=[["#4c4365","#544563"],["#3c3855","#3b344e"],["#272a41","#29263c"],["#181d31","#171b2c"]];
+    for(let z=0;z<4;z++){const peaks=mountainLine(3-z,r);for(const p of peaks)p[1]+=H*z*.011;const q=b.createLinearGradient(0,horizon-H*.22,0,horizon);q.addColorStop(0,ranges[z][0]);q.addColorStop(1,ranges[z][1]);path(b,[...peaks,[W,horizon+H*.03],[0,horizon+H*.03]],q,null);
+      if(z===2)for(let i=2;i<peaks.length-2;i++){let p=peaks[i];if(p[1]<peaks[i-1][1]&&p[1]<peaks[i+1][1])path(b,[p,[p[0]+W*.02,p[1]+H*.034],[p[0]-W*.003,p[1]+H*.016]],"#ab97b012",null)}
+    }
+    b.fillStyle="#b9a1c160";b.fillRect(0,horizon-1,W,1);
+    const lake=b.createLinearGradient(0,horizon,0,H);[[0,"#38334f"],[.07,"#29283f"],[.42,"#181b31"],[1,"#090d1a"]].forEach(v=>lake.addColorStop(...v));b.fillStyle=lake;b.fillRect(0,horizon,W,H-horizon);
+    radial(b,CX,horizon+H*.045,W*.31,H*.165,[[0,"#a585bf34"],[.6,"#6f67a615"],[1,"#39446f00"]]);
+    for(let i=0,n=min(1350,Math.round(W*H/660))+220;i<n;i++){const u=r(),x=r()*W,y=horizon+u*(H-horizon),len=(1.2+r()*(3+u*28))*max(.6,min(1.5,W/1100));const a=(.024+.065*r())*(1-u*.75);b.fillStyle="rgba(180,178,218,"+a+")";b.fillRect(x,y,len,.5+u*.42)}
+    radial(b,CX,CY,S*1.35,S*1.12,[[0,"#ab6fdf24"],[.45,"#7957ba11"],[1,"#50337500"]]);
+    const vign=b.createRadialGradient(CX,H*.43,min(W,H)*.24,CX,H*.52,max(W*.68,H*.69));vign.addColorStop(0,"#02040e00");vign.addColorStop(1,"#02040e74");b.fillStyle=vign;b.fillRect(0,0,W,H);
+    glints=Array.from({length:85},()=>({u:r(),a:r(),seed:r()*TAU}));
+  }
+  function rotate(v,yaw,roll,tilt=0){let [x,y,z]=v,xx=x*cos(yaw)+z*sin(yaw),zz=-x*sin(yaw)+z*cos(yaw),yy=y*cos(tilt)-zz*sin(tilt);zz=y*sin(tilt)+zz*cos(tilt);return [xx*cos(roll)-yy*sin(roll),xx*sin(roll)+yy*cos(roll),zz]}
+  function project(v){const f=5/(5-v[2]);return [CX+S*v[0]*f, CY+S*v[1]*f]}
+  const hull=[[.035,-1.03,.032]],nFaces=7;
+  for(let i=0;i<nFaces;i++){let a=TAU*i/nFaces;hull.push([.363*cos(a),-.21+.083*sin(a*2+.5),.35*sin(a)])}
+  for(let i=0;i<nFaces;i++){let a=TAU*(i+.09)/nFaces;hull.push([.388*cos(a),.06+.056*sin(a*2+.6),.368*sin(a)])}
+  hull.push([-.055,.91,-.042]);
+  const faces=[];
+  for(let i=0;i<nFaces;i++){let j=(i+1)%nFaces;faces.push([0,i+1,j+1,i,0],[i+1,i+1+nFaces,j+1+nFaces,i,1],[i+1,j+1+nFaces,j+1,i,2],[i+1+nFaces,15,j+1+nFaces,i,3])}
+  function mesh(time){
+    const yaw=.42+time*.25+dx*.12,roll=.095+sin(time*.3)*.038+dx*.035,tilt=.06+dy*.045,bob=sin(time*.76)*.035;
+    const vv=hull.map(v=>{const a=rotate(v,yaw,roll,tilt);a[1]+=bob;return a});
+    const ff=faces.map(f=>{const p=vv[f[0]],q=vv[f[1]],r=vv[f[2]],u=q.map((v,i)=>v-p[i]),v=r.map((w,i)=>w-p[i]);let nx=u[1]*v[2]-u[2]*v[1],ny=u[2]*v[0]-u[0]*v[2],nz=u[0]*v[1]-u[1]*v[0],length=Math.hypot(nx,ny,nz);nx/=length;ny/=length;nz/=length;return {f,p:[p,q,r],z:(p[2]+q[2]+r[2])/3,nx,ny,nz}});
+    ff.sort((a,b)=>a.z-b.z);
+    for(const a of ff){let pts=a.p.map(project),l=clamp((a.nx*-.48+a.ny*-.55+a.nz*.69+1)*.5,0,1),facet=a.f[4],hue=246+27*(a.nx+.8)/1.8+8*sin(a.f[3]*2),light=20+42*l+(facet===1?8:0);
+      let g=c.createLinearGradient(pts[0][0],pts[0][1],pts[2][0]+.2,pts[2][1]+.2);
+      let spec=Math.pow(max(0,l-.16)/.84,4.2);const cold=clamp(.5+a.nx*.8,0,1);hue-=cold**3*33;light+=facet===1?6:0;
+      g.addColorStop(0,"hsla("+hue+",73%,"+min(95,light+34*spec+8)+"%,.90)");g.addColorStop(.57,"hsla("+(hue+8)+",58%,"+light+"%,.88)");g.addColorStop(1,"hsla("+(hue-17)+",65%,"+min(90,light+10)+"%,.94)");
+      path(c,pts,g,"rgba(227,214,255,"+(.11+l*.28)+")",clamp(S/250,.45,1.25));
+    }
+    // Internal caustic: a narrow reflected facet rises and falls with the gem itself.
+    const P=(x,y,z)=>{let a=rotate([x,y,z],yaw,roll,tilt);a[1]+=bob;return project(a)};const core=P(.005,-.12,.16),hi=P(.06,-.63,.12),lo=P(-.04,.52,.16),edge=P(.12,.03,.16);const ray=c.createLinearGradient(hi[0],hi[1],lo[0],lo[1]);ray.addColorStop(0,"#dbd8ff10");ray.addColorStop(.48,"rgba(230,221,255,"+(.25+pulse*.36)+")");ray.addColorStop(1,"#bcc6ff0c");path(c,[hi,core,lo,edge],ray,null);radial(c,core[0],core[1],S*(.13+pulse*.15),S*(.19+pulse*.15),[[0,"rgba(230,213,255,"+(.22+pulse*.23)+")"],[1,"#d8baff00"]]);
+    let p=project(vv[0]);twinkle(c,p[0],p[1],S*.028,"#f3dcf4e8");
+  }
+  // Inclined planes are split at z=0 so the near side passes in front of the gem.
+  const planes=[{r:1.24,inc:.34,rot:-.25,col:"189,156,230",speed:.22},{r:1.08,inc:.53,rot:.49,col:"145,182,213",speed:-.19},{r:.90,inc:.25,rot:-.91,col:"231,193,168",speed:.16}];
+  function onRing(p,a,time){const u=p.r*cos(a),v=p.r*sin(a),rot=p.rot+.045*sin(time*.12+p.rot)+dx*.027,inc=p.inc+dy*.016,y=v*sin(inc),z=v*cos(inc);return [u*cos(rot)-y*sin(rot),u*sin(rot)+y*cos(rot),z]}
+  function ringPass(front,time){
+    planes.forEach((p,j)=>{const start=front?0:Math.PI, steps=64, pts=[];for(let i=0;i<=steps;i++)pts.push(project(onRing(p,start+Math.PI*i/steps,time)));path(c,pts,null,"rgba("+p.col+","+(front?.49:.29)+")",j===0?.95:.7);
+      if(!j){for(let k=0;k<78;k++){const a=TAU*k/78+.035*time;if((sin(a)>=0)!==front)continue;let v=onRing(p,a,time),m=(k%6===0?1.047:1.021);path(c,[project(v),project(v.map(q=>q*m))],null,"rgba(194,169,232,"+(front?.36:.19)+")",.72)}}
+      const angle=time*p.speed+j*1.92+.72;if((sin(angle)>=0)!==front)return;
+      const trail=[];for(let k=0;k<=18;k++){let a=angle-(1-k/18)*.25*Math.sign(p.speed);if((sin(a)>=0)===front)trail.push(project(onRing(p,a,time)))}if(trail.length>1)path(c,trail,null,"rgba("+p.col+",.68)",1.4);
+      const pt=project(onRing(p,angle,time));radial(c,pt[0],pt[1],S*.054,S*.054,[[0,"rgba("+p.col+",.65)"],[1,"rgba("+p.col+",0)"]]);dot(c,pt[0],pt[1],max(1.1,S*.011),"#f3deec");
+    });
+  }
+  const stones=[[-.77,-.32,.145,.6],[.62,-.71,.104,-.54],[.85,.38,.087,.71],[-.54,.70,.077,-.8],[.52,.54,.045,.19],[-.94,.18,.054,-.15]];
+  function shard(s,i,time){let [x,y,k,tilt]=s;let phase=i*1.37,spin=time*(i%2?.39:-.35)+phase,up=sin(time*.49+phase)*.038;x+=.018*cos(time*.32+phase)+dx*.013;y+=up;
+    const pv=(a,h,z)=>project([x+(a*cos(tilt)-h*sin(tilt))*k,y+(a*sin(tilt)+h*cos(tilt))*k,z*k+.03*sin(phase)]);
+    const mid=Array.from({length:4},(_,j)=>[.41*cos(spin+j*Math.PI/2),-.02,.41*sin(spin+j*Math.PI/2)]);
+    for(const j of [0,1,2,3].sort((a,b)=>mid[a][2]+mid[(a+1)%4][2]-mid[b][2]-mid[(b+1)%4][2])){const h=mid[j],g=mid[(j+1)%4],n=(h[2]+g[2]+1)*.5;path(c,[pv(0,-1,0),pv(...h),pv(...g)],"hsla(263,59%,"+(30+50*n)+"%,.95)","#dac7ef62",.55);path(c,[pv(...h),pv(0,1,0),pv(...g)],"hsla(251,43%,"+(17+42*n)+"%,.92)",null)}
+  }
+  function draw(){
+    const phase=t; c.setTransform(D,0,0,D,0,0);c.clearRect(0,0,W,H);const x=CX+dx*S*.038,y=CY+dy*S*.024,lakeSpan=min(W*.46,S*1.65);
+    for(let i=0;i<glints.length;i++){const g=glints[i],u=g.u,fade=(1-u)**1.8,yy=horizon+u*H*.22,xx=CX+(g.a-.5)*lakeSpan*(.20+u*.75)+sin(u*20+phase*.55+g.seed)*S*.052;const len=(.014+(.5+.5*cos(g.seed+phase*.51))*.095)*(1+.5*u)*S;c.fillStyle="rgba(203,174,239,"+(.32*fade*(.75+.25*sin(phase*.8+g.seed)))+")";c.fillRect(xx-len*.5,yy,len,clamp(S*.0043,.55,1.2))}
+    c.save();c.translate(x-CX,y-CY);radial(c,CX,CY,S*.95,S*1.12,[[0,"#b077f025"],[.47,"#a165db13"],[1,"#633ab600"]]);
+    for(let i=0;i<36;i++){let a=i*2.39996+phase*(.011+(i%4)*.003),radius=.56+(i%11)*.090,yoff=sin(a*.7+i)*.27;const q=project([cos(a)*radius,sin(a)*radius*.67+yoff,sin(a+.5)*.25]);dot(c,q[0],q[1],.52+(i%4)*.19,"rgba(231,210,245,"+(.23+.19*(.5+.5*sin(a+i*3)))+")")}
+    ringPass(false,phase);stones.forEach((s,i)=>shard(s,i,phase));mesh(phase);ringPass(true,phase);
+    if(pulse>0){const f=1-pulse;for(let j=0;j<2;j++){let u=clamp(f*1.25-j*.17,0,1);if(u<=0||u>=1)continue;const q=[];for(let i=0;i<=72;i++){const a=i*TAU/72;const v=onRing(planes[0],a,phase).map(w=>w*(.50+u*1.08));q.push(project(v))}path(c,q,null,"rgba(229,201,246,"+(sin(u*Math.PI)*.45)+")",1.15)} }
+    c.restore();
+  }
+  function updateControl(){jewelButton.disabled=paused;control.setAttribute("aria-pressed",String(paused));const label=paused?"播放动画":"暂停动画";control.setAttribute("aria-label",label);control.title=label}
+  function frame(now){raf=0;if(paused||document.hidden)return;if(!prev)prev=now;if(now-frameAt>=1000/32-1){const dt=min((now-prev)/1000,.08);t+=dt;pulse=max(0,pulse-dt*.46);prev=now;frameAt=now;dx+=(wantX-dx)*(1-Math.exp(-dt*3));dy+=(wantY-dy)*(1-Math.exp(-dt*3));draw()}raf=requestAnimationFrame(frame)}
+  function sync(){if(raf)cancelAnimationFrame(raf);raf=0;prev=0;frameAt=0;updateControl();if(!paused&&!document.hidden)raf=requestAnimationFrame(frame);else draw()}
+  function resize(){const bounds=root.getBoundingClientRect();W=max(1,bounds.width);H=max(1,bounds.height);D=min(window.devicePixelRatio||1,1.6,Math.sqrt(2500000/(W*H)));for(const el of [sky,stage]){el.width=Math.round(W*D);el.height=Math.round(H*D)}S=min(W*.332,H*.213);CX=W*.5;CY=H*(W<H?.441:.414);horizon=H*.676;paintSky();draw()}
+  function reducedChanged(){paused=motion.matches;if(paused){dx=dy=wantX=wantY=0}sync()}
+  jewelButton.addEventListener("click",()=>{if(!paused&&pulse<.04)pulse=1});control.addEventListener("click",()=>{paused=!paused;sync()});document.addEventListener("visibilitychange",sync);
+  root.addEventListener("pointermove",e=>{if(paused||e.pointerType==="touch")return;wantX=clamp(2*e.clientX/W-1,-1,1);wantY=clamp(2*e.clientY/H-1,-1,1)},{passive:true});
+  root.addEventListener("pointerleave",()=>{wantX=wantY=0});if(motion.addEventListener)motion.addEventListener("change",reducedChanged);else if(motion.addListener)motion.addListener(reducedChanged);
+  window.addEventListener("resize",resize,{passive:true});resize();root.classList.add("loaded");control.classList.add("ready");sync();
+})();
+</script></body></html>
